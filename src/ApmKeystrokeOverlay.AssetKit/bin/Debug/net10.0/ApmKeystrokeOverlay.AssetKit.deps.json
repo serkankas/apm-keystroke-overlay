@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ApmKeystrokeOverlay.AssetKit/1.0.0": {
+        "runtime": {
+          "ApmKeystrokeOverlay.AssetKit.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ApmKeystrokeOverlay.AssetKit/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

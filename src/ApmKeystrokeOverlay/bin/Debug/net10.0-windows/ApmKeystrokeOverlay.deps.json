@@ -1,0 +1,308 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ApmKeystrokeOverlay/1.0.0": {
+        "dependencies": {
+          "ApmKeystrokeOverlay.AssetKit": "1.0.0",
+          "H.NotifyIcon.Wpf": "2.4.1",
+          "SharpHook": "7.1.3",
+          "SkiaSharp.Views.WPF": "4.150.1"
+        },
+        "runtime": {
+          "ApmKeystrokeOverlay.dll": {}
+        }
+      },
+      "H.GeneratedIcons.System.Drawing/2.4.1": {
+        "runtime": {
+          "lib/net10.0/H.GeneratedIcons.System.Drawing.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.4.1.0"
+          }
+        }
+      },
+      "H.NotifyIcon/2.4.1": {
+        "dependencies": {
+          "H.GeneratedIcons.System.Drawing": "2.4.1"
+        },
+        "runtime": {
+          "lib/net10.0/H.NotifyIcon.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.4.1.0"
+          }
+        }
+      },
+      "H.NotifyIcon.Wpf/2.4.1": {
+        "dependencies": {
+          "H.NotifyIcon": "2.4.1"
+        },
+        "runtime": {
+          "lib/net10.0-windows7.0/H.NotifyIcon.Wpf.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.4.1.0"
+          }
+        }
+      },
+      "OpenTK/3.3.1": {
+        "runtime": {
+          "lib/net20/OpenTK.dll": {
+            "assemblyVersion": "3.3.1.0",
+            "fileVersion": "3.3.1.0"
+          }
+        }
+      },
+      "OpenTK.GLWpfControl/3.3.0": {
+        "dependencies": {
+          "OpenTK": "3.3.1"
+        },
+        "runtime": {
+          "lib/net452/GLWpfControl.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.3.0.0"
+          }
+        }
+      },
+      "SharpHook/7.1.3": {
+        "runtime": {
+          "lib/net10.0/SharpHook.dll": {
+            "assemblyVersion": "7.1.3.0",
+            "fileVersion": "7.1.3.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libuiohook.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libuiohook.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libuiohook.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-arm64/native/libuiohook.dylib": {
+            "rid": "maccatalyst-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-x64/native/libuiohook.dylib": {
+            "rid": "maccatalyst-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libuiohook.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libuiohook.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/uiohook.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/uiohook.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/uiohook.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp/4.150.1": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "4.150.1",
+          "SkiaSharp.NativeAssets.macOS": "4.150.1"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "4.150.0.0",
+            "fileVersion": "4.150.1.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/4.150.1": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/4.150.1": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.Views.Desktop.Common/4.150.1": {
+        "dependencies": {
+          "SkiaSharp": "4.150.1"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.Views.Desktop.Common.dll": {
+            "assemblyVersion": "4.150.0.0",
+            "fileVersion": "4.150.1.0"
+          }
+        }
+      },
+      "SkiaSharp.Views.WPF/4.150.1": {
+        "dependencies": {
+          "OpenTK": "3.3.1",
+          "OpenTK.GLWpfControl": "3.3.0",
+          "SkiaSharp": "4.150.1",
+          "SkiaSharp.Views.Desktop.Common": "4.150.1"
+        },
+        "runtime": {
+          "lib/net462/SkiaSharp.Views.WPF.dll": {
+            "assemblyVersion": "4.150.0.0",
+            "fileVersion": "4.150.1.0"
+          }
+        }
+      },
+      "ApmKeystrokeOverlay.AssetKit/1.0.0": {
+        "runtime": {
+          "ApmKeystrokeOverlay.AssetKit.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ApmKeystrokeOverlay/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "H.GeneratedIcons.System.Drawing/2.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gjYhuwHQzISqKhcNYaRdDhzKCoqLZii+6TTHP0MQf4Q9+H6z4f4A5Xu/j8B8XpFPQ1grCMlQYREvNyNJT9Q/Bg==",
+      "path": "h.generatedicons.system.drawing/2.4.1",
+      "hashPath": "h.generatedicons.system.drawing.2.4.1.nupkg.sha512"
+    },
+    "H.NotifyIcon/2.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nNPgNzo5UHcWYpVLO3AsRlH8fKE9shBA7/WLpZrFZUFbzpKGcLnz15Kmg0pQ851aboAfm3YuHjYFsYQges/pyw==",
+      "path": "h.notifyicon/2.4.1",
+      "hashPath": "h.notifyicon.2.4.1.nupkg.sha512"
+    },
+    "H.NotifyIcon.Wpf/2.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aDfDSHCCOWgQoIvAApiog/MhriXibacqANQm+b5GaRCgRg92u5J2QcoW2C+wIblgxhtGx3o32/DCKWRR5C/KLw==",
+      "path": "h.notifyicon.wpf/2.4.1",
+      "hashPath": "h.notifyicon.wpf.2.4.1.nupkg.sha512"
+    },
+    "OpenTK/3.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vJ00JIs0EOEhqU3+1w6ocurNUFaewd7YXV8sixI029AQeQaht0QjDGgXm2Fk/y8A5Wtx6UsmrjJDKi4USoVeSg==",
+      "path": "opentk/3.3.1",
+      "hashPath": "opentk.3.3.1.nupkg.sha512"
+    },
+    "OpenTK.GLWpfControl/3.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-viHlwA0RIYLA1EyoA+gOkfqpA9xMZV6HigVYhaHaEsYb3jk518RdCKEdFggu/P4oYUNYZmmHaUYDC9pwarkXjA==",
+      "path": "opentk.glwpfcontrol/3.3.0",
+      "hashPath": "opentk.glwpfcontrol.3.3.0.nupkg.sha512"
+    },
+    "SharpHook/7.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SaQp+F9fh1ut9Hi3V8mYwzEq1DzrJL4zeFfUc6TDACkjvrGEVtbVC5X3JR4A4/YPTZ39imWhe5b3j7gDScSBWQ==",
+      "path": "sharphook/7.1.3",
+      "hashPath": "sharphook.7.1.3.nupkg.sha512"
+    },
+    "SkiaSharp/4.150.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5v3T8X1N62Dp+AkPO70GNBNS/NRBPGMOTiN+Prg33sZAcm/Ug3YOAH+3RTj/jxJV8NGTJs2idGpC2Qdae2mGLQ==",
+      "path": "skiasharp/4.150.1",
+      "hashPath": "skiasharp.4.150.1.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/4.150.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r755HVwaHZhyf1clWjrM2/RoOZYCzkQEmE9pu/mVsebPejWu52niNPUwtfyf112qoF0PIk6OndqVOUoITj6TwQ==",
+      "path": "skiasharp.nativeassets.macos/4.150.1",
+      "hashPath": "skiasharp.nativeassets.macos.4.150.1.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/4.150.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qrLSL8OonbkMJdSH8heK0Jl39Y2xxZGdd7Ru4cyBXk2ITdx+Fu1sCFLmvCKmnMaYs//mlN/YSpSpOurEXErcQw==",
+      "path": "skiasharp.nativeassets.win32/4.150.1",
+      "hashPath": "skiasharp.nativeassets.win32.4.150.1.nupkg.sha512"
+    },
+    "SkiaSharp.Views.Desktop.Common/4.150.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zJggQTJtcXX1JKy75Vl+4jhEv91wTEMoiMYdLPfEhC8nNo1Fl+iaD+q5Gxd6GILXZk+jGy/OKDXi4mthgO8k7A==",
+      "path": "skiasharp.views.desktop.common/4.150.1",
+      "hashPath": "skiasharp.views.desktop.common.4.150.1.nupkg.sha512"
+    },
+    "SkiaSharp.Views.WPF/4.150.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H4l8ErXJajlWirwSX40+IEhbrBGWA7UmBdkPQqrNQ1jtXIwvNLPZIh3a3PGlKQzI1rSa6/ibbyZZzgM8VFby4Q==",
+      "path": "skiasharp.views.wpf/4.150.1",
+      "hashPath": "skiasharp.views.wpf.4.150.1.nupkg.sha512"
+    },
+    "ApmKeystrokeOverlay.AssetKit/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

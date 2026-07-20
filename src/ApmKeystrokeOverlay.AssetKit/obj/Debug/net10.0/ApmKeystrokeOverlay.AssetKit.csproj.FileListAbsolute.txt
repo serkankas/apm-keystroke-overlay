@@ -1,0 +1,11 @@
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\bin\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.deps.json
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\bin\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.dll
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\bin\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.pdb
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.AssemblyInfoInputs.cache
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.AssemblyInfo.cs
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.csproj.CoreCompileInputs.cache
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.dll
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\refint\ApmKeystrokeOverlay.AssetKit.dll
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ApmKeystrokeOverlay.AssetKit.pdb
+C:\Users\serka\Desktop\github-code-etc\apm-keystroke-overlay\src\ApmKeystrokeOverlay.AssetKit\obj\Debug\net10.0\ref\ApmKeystrokeOverlay.AssetKit.dll

@@ -1,0 +1,22 @@
+<Window x:Class="ApmKeystrokeOverlay.Apm.ApmSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="APM Ayarları" SizeToContent="Height" Width="340" WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <StackPanel Margin="12">
+        <TextBlock Text="Hangi input türleri APM'e sayılsın?" FontWeight="Bold" Margin="0,0,0,8" />
+        <CheckBox x:Name="KeyDownCheck" Content="Tuşa basma (key down)" Margin="0,2" Checked="Kind_Changed" Unchecked="Kind_Changed" />
+        <CheckBox x:Name="KeyUpCheck" Content="Tuşu bırakma (key up)" Margin="0,2" Checked="Kind_Changed" Unchecked="Kind_Changed" />
+        <CheckBox x:Name="MouseDownCheck" Content="Mouse tıklama (buton bas)" Margin="0,2" Checked="Kind_Changed" Unchecked="Kind_Changed" />
+        <CheckBox x:Name="MouseUpCheck" Content="Mouse bırakma (buton bırak)" Margin="0,2" Checked="Kind_Changed" Unchecked="Kind_Changed" />
+        <CheckBox x:Name="ScrollCheck" Content="Mouse scroll" Margin="0,2" Checked="Kind_Changed" Unchecked="Kind_Changed" />
+
+        <TextBlock Text="Not: Mouse hareketi/konumu hiçbir zaman sayılmaz (mouse sensör DPI farkları APM'i adaletsiz kılar)." TextWrapping="Wrap" FontSize="10" Foreground="Gray" Margin="0,8,0,8" />
+
+        <TextBlock Text="Rolling window (saniye)" Margin="0,4,0,0" />
+        <TextBox x:Name="WindowSecondsBox" TextChanged="WindowSeconds_Changed" Margin="0,2,0,8" />
+
+        <Button Content="Kaydet ve Kapat" Click="SaveAndClose_Click" Padding="6,4" />
+        <TextBlock x:Name="StatusText" Margin="0,6,0,0" Foreground="Green" />
+    </StackPanel>
+</Window>

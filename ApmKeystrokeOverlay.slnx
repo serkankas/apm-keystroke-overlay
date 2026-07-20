@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApmKeystrokeOverlay.AssetKit/ApmKeystrokeOverlay.AssetKit.csproj" />
+    <Project Path="src/ApmKeystrokeOverlay.AssetPackEditor/ApmKeystrokeOverlay.AssetPackEditor.csproj" />
+    <Project Path="src/ApmKeystrokeOverlay/ApmKeystrokeOverlay.csproj" />
+  </Folder>
+</Solution>

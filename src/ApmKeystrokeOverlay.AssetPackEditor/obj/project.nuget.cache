@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "sV3ddgZVPIE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\serka\\Desktop\\github-code-etc\\apm-keystroke-overlay\\src\\ApmKeystrokeOverlay.AssetPackEditor\\ApmKeystrokeOverlay.AssetPackEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\serka\\.nuget\\packages\\skiasharp\\4.150.1\\skiasharp.4.150.1.nupkg.sha512",
+    "C:\\Users\\serka\\.nuget\\packages\\skiasharp.nativeassets.macos\\4.150.1\\skiasharp.nativeassets.macos.4.150.1.nupkg.sha512",
+    "C:\\Users\\serka\\.nuget\\packages\\skiasharp.nativeassets.win32\\4.150.1\\skiasharp.nativeassets.win32.4.150.1.nupkg.sha512"
+  ],
+  "logs": []
+}
